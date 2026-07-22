@@ -1,1 +1,2 @@
 *.pyc
+store/tests/__pycache__/
